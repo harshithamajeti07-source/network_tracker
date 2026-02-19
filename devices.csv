@@ -1,0 +1,5 @@
+vendor,ip_address,model,status
+Cisco,192.168.1.1,ISR 4331,active
+Juniper,192.168.1.2,EX4300,inactive
+Cisco,192.168.1.3,Catalyst 9300,active
+Arista,192.168.1.4,7050,inactive
